@@ -1,0 +1,8 @@
+/media/linkedin-banner.jpg
+  Access-Control-Allow-Origin: *
+
+/media/*
+  Cache-Control: public, max-age=604800
+
+/stream/*
+  Cache-Control: public, max-age=604800

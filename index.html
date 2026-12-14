@@ -1,0 +1,2385 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <script>document.documentElement.classList.add("js")</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preload" as="image" href="media/showreel-poster.jpg" fetchpriority="high" />
+  <title>Ahmed Elbehary — AI Video · Web Apps · Automation</title>
+  <meta name="description" content="Commercial AI videos, web apps and automations for brands and agencies in Saudi Arabia, the UAE, Qatar and Egypt, in Arabic and English." />
+
+  <!-- Open Graph / WhatsApp / LinkedIn Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ahmed Elbehary — AI Video · Web Apps · Automation" />
+  <meta property="og:description" content="Commercial AI videos, web apps and automations for brands and agencies in Saudi Arabia, the UAE, Qatar and Egypt, in Arabic and English." />
+  <meta property="og:url" content="https://ahmed-elbehary.pages.dev/" />
+  <meta property="og:image" content="https://ahmed-elbehary.pages.dev/media/og-cover.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="627" />
+  <meta property="og:image:alt" content="Ahmed Elbehary — AI Video · Web Apps · Automation portfolio" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ahmed Elbehary — AI Video · Web Apps · Automation" />
+  <meta name="twitter:description" content="Commercial AI videos, web apps and automations for brands and agencies in Saudi Arabia, the UAE, Qatar and Egypt, in Arabic and English." />
+  <meta name="twitter:image" content="https://ahmed-elbehary.pages.dev/media/og-cover.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="https://cdn.fontshare.com/wf/FPDAZ2S6SW4QMSRIIKNNGTPM6VIXYMKO/5HNPQ453FRLIQWV2FNOBUU3FKTDZQVSG/Z3MGHFHX6DCTLQ55LJYRJ5MDCZPMFZU6.woff2" crossorigin />
+  <style>
+    @font-face { font-family: 'Clash Display'; src: url('https://cdn.fontshare.com/wf/2GQIT54GKQY3JRFTSHS4ARTRNRQISSAA/3CIP5EBHRRHE5FVQU3VFROPUERNDSTDF/JTSL5QESUXATU47LCPUNHZQBDDIWDOSW.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: optional; }
+    @font-face { font-family: 'Clash Display'; src: url('https://cdn.fontshare.com/wf/FPDAZ2S6SW4QMSRIIKNNGTPM6VIXYMKO/5HNPQ453FRLIQWV2FNOBUU3FKTDZQVSG/Z3MGHFHX6DCTLQ55LJYRJ5MDCZPMFZU6.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: optional; }
+    @font-face { font-family: 'Clash Display'; src: url('https://cdn.fontshare.com/wf/BFBSY7LX5W2U2EROCLVVTQP4VS7S4PC3/IIUX4FGTMD2LK2VWD3RVTAS4SSMUN7B5/53RZKGODFYDW3QHTIL7IPOWTBCSUEZK7.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: optional; }
+  </style>
+
+  <style>
+    :root {
+      --bg-page: #091114;
+      --bg-surface: #0F1A1F;
+      --bg-card: #132127;
+      --bg-card-hover: #182931;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-gold: rgba(var(--gold-rgb), 0.32);
+      --gold: #D9A441;
+      --gold-rgb: 217, 164, 65;
+      --bg-deep: #05090B;
+      --bg-deep-2: #0B1519;
+      --gold-soft: rgba(var(--gold-rgb), 0.14);
+      --gold-light: #F0C674;
+      --text-primary: #F3F6F8;
+      --text-secondary: #A9B8C0;
+      --text-muted: #768892;
+      --success: #34D399;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow: 0 18px 45px rgba(0, 0, 0, 0.38);
+      --max-w: 1080px;
+      --font-display: 'Clash Display', 'Inter', sans-serif;
+      --font-ar: 'Readex Pro', 'Noto Naskh Arabic', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at 12% 0%, #11252C 0%, var(--bg-page) 45%);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .ar {
+      font-family: var(--font-ar);
+      direction: rtl;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img, video { display: block; max-width: 100%; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Sticky Bar */
+    #work, #web-apps, #how-i-work, #certifications, #contact, .project-card { scroll-margin-top: 80px; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(9, 17, 20, 0.86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 12px;
+      padding-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand-mini {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 12px rgba(var(--gold-rgb), 0.7);
+    }
+
+    .filter-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+    .filter-nav::-webkit-scrollbar { display: none; }
+    .filter-btn.clinic-nav { display:inline-flex; align-items:center; gap:7px; color:var(--gold-light); border-color:rgba(var(--gold-rgb),.6); background:rgba(var(--gold-rgb),.10); font-weight:600; text-decoration:none; }
+    .filter-btn.clinic-nav:hover { background:rgba(var(--gold-rgb),.2); border-color:var(--gold); color:#fff; }
+    .clinic-nav .pulse { position:relative; width:7px; height:7px; border-radius:50%; background:var(--gold); flex:none; }
+    .clinic-nav .pulse::after { content:""; position:absolute; inset:-4px; border-radius:50%; border:2px solid var(--gold); opacity:0; animation:clinicPulse 1.8s ease-out infinite; }
+    @keyframes clinicPulse { 0%{transform:scale(.5);opacity:.9} 100%{transform:scale(1.6);opacity:0} }
+    .clinic-nav .new-tag { font-size:.62rem; font-weight:800; letter-spacing:.06em; color:var(--bg-page); background:var(--gold); border-radius:999px; padding:1px 6px; line-height:1.5; }
+    @media (prefers-reduced-motion: reduce) { .clinic-nav .pulse::after { animation:none; } }
+
+    .filter-btn {
+      background: transparent;
+      color: var(--text-secondary);
+      border: 1px solid transparent;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .filter-btn:hover {
+      color: var(--text-primary);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .filter-btn.active {
+      color: var(--bg-page);
+      background: var(--gold);
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 48px 0 36px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .avatar-wrap {
+      width: 150px;
+      height: 150px;
+      border-radius: 20px;
+      padding: 3px;
+      background: linear-gradient(135deg, var(--gold), rgba(var(--gold-rgb), 0.18));
+      box-shadow: var(--shadow);
+    }
+
+    .avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 17px;
+      background: var(--bg-card);
+    }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      margin-bottom: 14px;
+    }
+
+    .hero-bio {
+      font-size: 1.03rem;
+      color: var(--text-secondary);
+      max-width: 720px;
+      margin-bottom: 20px;
+    }
+
+    .tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .tag {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .tag.gold {
+      color: var(--gold-light);
+      border-color: var(--border-gold);
+      background: var(--gold-soft);
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .contact-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.86rem;
+      color: var(--text-primary);
+      transition: border-color 0.18s ease, background 0.18s ease;
+    }
+
+    .contact-chip:hover {
+      border-color: var(--border-gold);
+      background: var(--bg-card);
+    }
+
+    .contact-chip .label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .copy-btn {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--gold-light);
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--gold);
+      color: var(--bg-page);
+      border-color: var(--gold);
+    }
+
+
+    /* CV viewer (works inside sandboxed hosts and on mobile) */
+    .cv-modal{position:fixed;inset:0;z-index:9999;display:none;background:rgba(5,10,12,.88);backdrop-filter:blur(4px);overflow:auto;-webkit-overflow-scrolling:touch}
+    .cv-modal.open{display:block}
+    .cv-modal-bar{position:sticky;top:0;display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;padding:12px;background:rgba(9,17,20,.96);border-bottom:1px solid var(--border-gold)}
+    .cv-modal-bar a,.cv-modal-bar button{font:600 14px/1 'Inter',sans-serif;padding:11px 18px;border-radius:999px;cursor:pointer;text-decoration:none;border:1px solid var(--border-gold)}
+    .cv-modal-bar .dl{background:var(--gold);color:var(--bg-page);border-color:var(--gold)}
+    .cv-modal-bar .x{background:transparent;color:var(--text-primary)}
+    .cv-modal img{display:block;width:min(900px,96vw);height:auto;margin:18px auto 40px;border-radius:6px;box-shadow:var(--shadow);background:#fff}
+    .cta-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold);
+      color: var(--bg-page);
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 10px 16px;
+      border-radius: 10px;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .cta-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-1px);
+    }
+
+    /* Section Headings */
+    .section {
+      padding-top: 44px;
+      padding-bottom: 44px;
+    }
+
+    .section-header {
+      margin-bottom: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      margin-top: 4px;
+    }
+
+    /* Project Cards */
+    .projects-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .project-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.2s ease;
+    }
+
+    .project-card:hover {
+      border-color: rgba(var(--gold-rgb), 0.24);
+    }
+
+    .project-card.hidden-by-filter {
+      display: none;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text-secondary);
+    }
+
+    .badge.flagship {
+      background: var(--gold);
+      color: var(--bg-page);
+    }
+
+    .badge.spec {
+      background: var(--gold-soft);
+      color: var(--gold-light);
+      border: 1px solid var(--border-gold);
+    }
+
+    .project-title {
+      font-size: clamp(1.45rem, 3vw, 1.9rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .project-ar {
+      font-size: 1.05rem;
+      color: var(--gold);
+      font-weight: 600;
+      margin-top: 4px;
+    }
+
+    .duration-pill {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--gold-light);
+      background: var(--gold-soft);
+      border: 1px solid var(--border-gold);
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Visual-First Media Area */
+    .media-block {
+      margin: 18px 0 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .video-shell {
+      position: relative;
+      background: var(--bg-deep);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .video-shell video {
+      width: 100%;
+      max-height: 520px;
+      background: var(--bg-deep);
+      object-fit: contain;
+    }
+
+    .player { position: relative; }
+    .player .go {
+      position: absolute; inset: 0; display: grid; place-items: center;
+      border: 0; background: rgba(5, 9, 11, 0.2); cursor: pointer;
+    }
+    .player .go span {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--gold); color: var(--bg-page); font: 700 0.95rem 'Inter', sans-serif;
+      padding: 12px 20px; border-radius: 999px; box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5);
+    }
+    .player .go span::before {
+      content: ""; border-left: 13px solid var(--bg-page);
+      border-top: 8px solid transparent; border-bottom: 8px solid transparent;
+    }
+    .player .go:hover span { background: var(--gold-light); }
+    .player .go[hidden] { display: none; }
+
+    .video-shell.vertical video {
+      max-height: 560px;
+      margin: 0 auto;
+    }
+
+    .video-caption-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 12px 16px;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .video-caption-bar strong {
+      color: var(--text-primary);
+    }
+
+    .ext-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--gold-light);
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 5px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border-gold);
+      background: var(--gold-soft);
+      transition: all 0.15s ease;
+    }
+
+    .ext-link:hover {
+      background: var(--gold);
+      color: var(--bg-page);
+    }
+
+    /* Image Galleries */
+    .gallery {
+      display: grid;
+      gap: 12px;
+    }
+
+    .gallery.cols-2 { grid-template-columns: repeat(2, 1fr); }
+    .gallery.cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .gallery.cols-4 { grid-template-columns: repeat(4, 1fr); }
+
+    .gallery-item {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      cursor: zoom-in;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.03);
+    }
+
+    .gallery-item.ratio-16-9 { aspect-ratio: 16 / 9; }
+    .gallery-item.ratio-4-5 { aspect-ratio: 4 / 5; }
+    .gallery-item.ratio-1-1 { aspect-ratio: 1 / 1; }
+
+    .gallery-caption {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* Copy & Details */
+    .lead-text {
+      font-size: 0.98rem;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 18px 0;
+    }
+
+    .pillar {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--gold);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+
+    .pillar-num {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .pillar h4 {
+      font-size: 0.98rem;
+      margin-bottom: 6px;
+    }
+
+    .pillar p {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 18px 0;
+    }
+
+    .metric-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    .metric-val {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .metric-label {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      line-height: 1.35;
+    }
+
+    .process-list {
+      margin: 16px 0;
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+    }
+
+    .process-list li {
+      margin-bottom: 8px;
+    }
+
+    .capabilities-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      align-items: center;
+    }
+
+    .cap-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+
+    .cap-pill {
+      font-size: 0.78rem;
+      color: var(--text-primary);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    /* Interactive Automation Output Preview */
+    .live-output-box {
+      background: var(--bg-deep-2);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      margin: 20px 0;
+    }
+
+    .live-output-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--success);
+    }
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--success);
+    }
+
+    .sheet-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .sheet-tab {
+      background: var(--bg-card);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-family: var(--font-ar);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .sheet-tab.active {
+      background: var(--gold);
+      color: var(--bg-page);
+      border-color: var(--gold);
+      font-weight: 700;
+    }
+
+    .sheet-panel { display: none; overflow-x: auto; }
+    .sheet-panel.active { display: block; }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+      min-width: 560px;
+    }
+
+    .data-table th {
+      text-align: right;
+      background: rgba(var(--gold-rgb), 0.12);
+      color: var(--gold-light);
+      padding: 10px 12px;
+      font-weight: 700;
+      border-bottom: 1px solid var(--border-gold);
+      white-space: nowrap;
+    }
+
+    .data-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-primary);
+      text-align: right;
+    }
+
+    .data-table tr:last-child td { border-bottom: none; }
+
+    /* Secondary Automations Grid */
+    .auto-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .auto-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .auto-card-img {
+      background: #FFFFFF;
+      padding: 14px;
+      aspect-ratio: 16 / 9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: zoom-in;
+    }
+
+    .auto-card-img img {
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .auto-card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 10px;
+    }
+
+    .auto-flow {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--gold);
+    }
+
+    .auto-card-body h4 {
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .auto-card-body p {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .output-schema {
+      margin-top: auto;
+      background: var(--bg-deep-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .output-schema-title {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-light);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .output-schema ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .output-schema li::before {
+      content: "→ ";
+      color: var(--gold);
+    }
+
+    /* Certificates */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .cert-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--gold);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .cert-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .cert-meta {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    .cert-link {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--gold-light);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 48px;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+
+    .disclaimer {
+      max-width: 820px;
+      line-height: 1.7;
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(4, 9, 11, 0.92);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      cursor: zoom-out;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 88vh;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 20px;
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      width: 40px;
+      height: 40px;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+
+    /* Showreel */
+    .reel-section { padding: 8px 0 8px; }
+    .reel-shell { position: relative; border: 1px solid var(--border-gold, rgba(var(--gold-rgb),.3)); border-radius: var(--radius-lg); overflow: hidden; background: var(--bg-deep); box-shadow: var(--shadow); }
+    .reel-shell video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--bg-deep); }
+    .reel-sound { position: absolute; right: 16px; bottom: 16px; display: inline-flex; align-items: center; gap: 8px; background: rgba(9,17,20,.78); color: var(--text-primary); border: 1px solid rgba(var(--gold-rgb),.45); border-radius: 999px; padding: 10px 16px; font: 600 .85rem 'Inter', sans-serif; cursor: pointer; backdrop-filter: blur(6px); }
+    .reel-sound[hidden] { display: none; }
+    .reel-sound:hover { border-color: var(--gold); color: var(--gold-light); }
+    .reel-meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 12px; color: var(--text-secondary); font-size: .88rem; }
+    .reel-meta strong { color: var(--text-primary); }
+    .hero-reel-link { display: inline-flex; align-items: center; gap: 8px; color: var(--gold-light); font-weight: 600; font-size: .9rem; margin-top: 14px; }
+    .hero-reel-link::before { content: ""; border-left: 10px solid var(--gold); border-top: 6px solid transparent; border-bottom: 6px solid transparent; }
+
+    /* Read more */
+    details.more { margin-top: 18px; border-top: 1px solid var(--border); padding-top: 14px; }
+    details.more > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; color: var(--gold-light); font-weight: 600; font-size: .9rem; padding: 8px 14px; border: 1px solid rgba(var(--gold-rgb),.35); border-radius: 999px; user-select: none; }
+    details.more > summary::-webkit-details-marker { display: none; }
+    details.more > summary::after { content: "+"; font-size: 1.05rem; line-height: 1; }
+    details.more[open] > summary::after { content: "−"; }
+    details.more > summary:hover { border-color: var(--gold); }
+    details.more .more-body { display: flex; flex-direction: column; gap: 18px; margin-top: 18px; }
+    details.more .more-body > * { margin-top: 0 !important; margin-bottom: 0 !important; }
+
+    /* Group label */
+    .group-label { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-top: 12px; padding-top: 24px; border-top: 1px solid var(--border); }
+    .group-label h3 { font-size: 1.2rem; font-weight: 800; letter-spacing: -.01em; }
+    .group-label p { color: var(--text-secondary); font-size: .9rem; }
+    .group-label.hidden-by-filter { display: none; }
+
+    /* How I work */
+    .steps-grid, .pack-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .step-card, .pack-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 20px; }
+    .step-num { font-family: var(--font-mono); color: var(--gold); font-size: .85rem; margin-bottom: 8px; }
+    .step-card h3, .pack-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
+    .step-card p, .pack-card p { color: var(--text-secondary); font-size: .9rem; line-height: 1.55; }
+    .pack-card { border-top: 2px solid var(--gold); display: flex; flex-direction: column; gap: 10px; }
+    .pack-card ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+    .pack-card li { color: var(--text-secondary); font-size: .88rem; padding-left: 18px; position: relative; }
+    .pack-card li::before { content: ""; position: absolute; left: 0; top: .55em; width: 8px; height: 2px; background: var(--gold); }
+    .pack-tag { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--text-muted); }
+    .sub-title { font-size: 1.02rem; font-weight: 700; margin: 26px 0 12px; color: var(--text-primary); }
+
+    /* Final CTA */
+    .final-cta { background: linear-gradient(135deg, var(--bg-card), var(--bg-surface)); border: 1px solid rgba(var(--gold-rgb),.35); border-radius: var(--radius-lg); padding: 36px 28px; text-align: center; box-shadow: var(--shadow); }
+    .final-cta h2 { font-size: 1.6rem; font-weight: 800; letter-spacing: -.02em; }
+    .final-cta p { color: var(--text-secondary); margin: 10px auto 22px; max-width: 560px; }
+    .cta-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .clinic-card { display:block; margin-top:22px; padding:22px 24px; border:1px solid rgba(var(--gold-rgb),.45); border-radius:16px; background:linear-gradient(135deg, rgba(var(--gold-rgb),.12), rgba(var(--gold-rgb),.03)); color:var(--text-primary); text-decoration:none; transition:border-color .15s ease, transform .15s ease; }
+    .clinic-card:hover { border-color:var(--gold); transform:translateY(-1px); }
+    .code-link { margin:12px 0 0; font-size:.9rem; }
+    .code-link a { color:var(--text-secondary, #a8b3bd); text-decoration:underline; text-underline-offset:3px; }
+    .code-link a:hover { color:var(--gold); }
+    .clinic-tag { display:inline-block; font-size:.78rem; color:var(--gold-light); letter-spacing:.02em; margin-bottom:6px; }
+    .clinic-card strong { display:block; font-size:1.15rem; margin-bottom:4px; }
+    .clinic-sub { display:block; color:var(--text-secondary); font-size:.95rem; }
+    .clinic-go { display:inline-block; margin-top:10px; color:var(--gold); font-weight:700; font-size:.92rem; }
+    .cta-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-width: 220px; padding: 14px 22px; border-radius: 12px; font-weight: 700; font-size: .95rem; transition: transform .15s ease, background .15s ease, border-color .15s ease; }
+    .cta-btn:hover { transform: translateY(-1px); }
+    .cta-btn.wa { background: var(--gold); color: var(--bg-page); }
+    .cta-btn.wa:hover { background: var(--gold-light); }
+    .cta-btn.mail { border: 1px solid rgba(var(--gold-rgb),.5); color: var(--text-primary); }
+    .cta-btn.mail:hover { border-color: var(--gold); color: var(--gold-light); }
+    .cta-btn svg { width: 18px; height: 18px; flex: none; }
+
+    @media (max-width: 860px) {
+      .steps-grid, .pack-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .cta-btn { width: 100%; }
+      .reel-sound { right: 10px; bottom: 10px; padding: 8px 12px; font-size: .8rem; }
+    }
+
+
+    .hero-reel { margin: 14px 0 16px; }
+    .hero-reel .reel-meta { margin-top: 8px; }
+    .cta-secondary { display: inline-flex; align-items: center; justify-content: center; padding: 10px 16px; border-radius: 12px; border: 1px solid rgba(var(--gold-rgb),.45); color: var(--text-primary); font-weight: 600; font-size: .88rem; }
+    .cta-secondary:hover { border-color: var(--gold); color: var(--gold-light); }
+    .offer-box { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; background: var(--gold-soft, rgba(var(--gold-rgb),.1)); border: 1px solid rgba(var(--gold-rgb),.45); border-radius: var(--radius-md); padding: 14px 16px; margin: 16px 0 14px; }
+    .offer-text { flex: 1 1 260px; color: var(--text-primary); font-size: .95rem; line-height: 1.5; }
+    .offer-text strong { color: var(--gold-light); }
+    .offer-btn { min-width: 0; }
+    .concept-line { margin-top: 8px; color: var(--gold-light); font-size: .92rem; font-weight: 600; }
+    .project-ar { display: inline-block; text-align: right; }
+    .flow-problem, .flow-result { font-size: .9rem; line-height: 1.5; color: var(--text-secondary); margin: 6px 0; }
+    .flow-problem span, .flow-result span { display: inline-block; font-family: var(--font-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; padding: 2px 8px; border-radius: 999px; margin-right: 8px; vertical-align: 1px; }
+    .flow-problem span { color: #f3b4a8; border: 1px solid rgba(243,180,168,.4); }
+    .flow-result span { color: var(--gold-light); border: 1px solid rgba(var(--gold-rgb),.45); }
+    .web-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .stack-line { margin-top: 14px; font-family: var(--font-mono); font-size: .85rem; color: var(--gold-light); }
+    @media (max-width: 960px) { .web-steps { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) {
+      .web-steps { grid-template-columns: 1fr; }
+      .topbar-inner { flex-wrap: wrap; row-gap: 6px; }
+      .filter-nav { flex-wrap: wrap; overflow-x: visible; }
+      .filter-btn { padding: 5px 10px; font-size: .78rem; }
+      .offer-btn { width: 100%; }
+    }
+
+
+    #training-automation .gallery-item { background: #fff; }
+    #training-automation .gallery-item img, .auto-card-img img { object-fit: contain !important; width: 100%; height: 100%; background: #fff; }
+    /* Responsive */
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 20px; }
+      .avatar-wrap { width: 112px; height: 112px; }
+      .pillars-grid, .auto-grid, .cert-grid { grid-template-columns: 1fr; }
+      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery.cols-4 { grid-template-columns: repeat(2, 1fr); }
+      .gallery.cols-3 { grid-template-columns: repeat(2, 1fr); }
+      .project-card { padding: 20px; }
+    }
+
+    @media (max-width: 520px) {
+      .gallery.cols-3 { grid-template-columns: 1fr; }
+      .contact-bar { flex-direction: column; align-items: stretch; }
+      .contact-chip { justify-content: space-between; }
+      .cta-primary { justify-content: center; }
+    }
+
+    /* ===== Phase 1: display type, section labels, mobile menu ===== */
+    .hero h1, .section-title, .project-title, .group-label h3 { font-family: var(--font-display); letter-spacing: 0; word-spacing: 0.05em; }
+    .section-title { font-weight: 600; font-size: 1.7rem; }
+    .sec-label { display:block; font-family: var(--font-mono); font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .sec-label b { color: var(--text-muted); font-weight: 400; margin: 0 .5em; }
+    .work-filters { display:flex; flex-wrap:wrap; gap:6px; margin: 4px 0 22px; }
+    .work-filters .filter-btn { border-color: var(--border); }
+    .work-filters .filter-btn.active { border-color: var(--gold); }
+    .site-nav { display:flex; align-items:center; gap:6px; }
+    .site-nav a { color: var(--text-secondary); padding: 6px 13px; border-radius: 999px; font-size: .84rem; font-weight: 500; border: 1px solid transparent; white-space: nowrap; transition: all .18s ease; }
+    .site-nav a:hover { color: var(--text-primary); background: var(--gold-soft); }
+    .menu-btn { display:none; width:42px; height:42px; border-radius:12px; border:1px solid var(--border); background: var(--bg-card); color: var(--text-primary); align-items:center; justify-content:center; cursor:pointer; }
+    .menu-btn svg { width:20px; height:20px; }
+    @media (max-width: 860px) {
+      .topbar-inner { flex-wrap: wrap; row-gap: 8px; padding-top: 10px; padding-bottom: 8px; }
+      .site-nav { width: 100%; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; gap: 4px; padding-bottom: 2px; mask-image: linear-gradient(90deg, #000 88%, transparent); -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); }
+      .site-nav::-webkit-scrollbar { display: none; }
+      .site-nav a { padding: 6px 12px; font-size: .84rem; flex: none; }
+      #work, #web-apps, #how-i-work, #certifications, #contact, .project-card { scroll-margin-top: 112px; }
+      .section-title { font-size: 1.45rem; }
+    }
+
+    /* ===== Phase 2: hero ===== */
+    .hero-v2 { padding: 56px 0 40px; border-bottom: none; }
+    .hero-v2 .hero-headline { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.4rem, 7.2vw, 5.6rem); line-height: 1.04; letter-spacing: -0.01em; word-spacing: 0.08em; margin: 6px 0 30px; max-width: 14ch; }
+    .hero-headline .w { display: inline-block; opacity: 0; transform: translateY(0.45em); animation: wordIn .7s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: calc(var(--i) * 90ms + 120ms); }
+    .hero-headline .gold { color: var(--gold); font-style: italic; }
+    @keyframes wordIn { to { opacity: 1; transform: none; } }
+    .hero-v2 .hero-reel { margin: 0 0 22px; }
+    .hero-v2 .reel-shell { border-radius: 24px; border-color: rgba(var(--gold-rgb), .35); box-shadow: 0 0 0 1px rgba(var(--gold-rgb), .08), 0 30px 80px -20px rgba(var(--gold-rgb), .35), 0 20px 60px rgba(0,0,0,.5); }
+    .reel-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255,255,255,.12); }
+    .reel-progress span { display: block; height: 100%; background: var(--gold); transform-origin: left; transform: scaleX(0); transition: transform .25s linear; }
+    .hero-v2 .reel-sound { top: 16px; bottom: auto; right: 16px; padding: 7px 13px; font-size: .78rem; letter-spacing: .02em; }
+    .snd-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--text-muted); }
+    .reel-sound.on .snd-dot { background: var(--gold); box-shadow: 0 0 10px rgba(var(--gold-rgb), .8); }
+    .id-row { display: flex; align-items: center; gap: 16px; margin: 8px 0 18px; }
+    .id-row .avatar-wrap { width: 76px; height: 76px; border-radius: 16px; flex: none; }
+    .id-row .avatar-wrap img { border-radius: 13px; }
+    .id-name { font-family: var(--font-display); font-weight: 600; font-size: 1.6rem; letter-spacing: -0.01em; line-height: 1.15; }
+    .id-role { color: var(--text-secondary); font-size: .92rem; margin-top: 2px; }
+    .hero-body { max-width: 860px; }
+    .marquee { overflow: hidden; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: rgba(var(--gold-rgb), .04); padding: 14px 0; }
+    .marquee-track { display: flex; width: max-content; gap: 22px; align-items: center; animation: marquee 32s linear infinite; }
+    .marquee-track span { font-family: var(--font-mono); font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: var(--text-secondary); white-space: nowrap; }
+    .marquee-track i { font-style: normal; color: var(--gold); }
+    .marquee:hover .marquee-track { animation-play-state: paused; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+    @media (max-width: 860px) {
+      .hero-v2 { padding: 34px 0 30px; }
+      .hero-v2 .hero-headline { margin-bottom: 22px; }
+      .hero-v2 .reel-shell { border-radius: 18px; }
+      .hero-v2 .reel-sound { top: 10px; right: 10px; padding: 6px 11px; }
+      .id-row .avatar-wrap { width: 64px; height: 64px; }
+      .id-name { font-size: 1.35rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-headline .w { animation: none; opacity: 1; transform: none; }
+      .marquee-track { animation: none; }
+      .reel-progress span { transition: none; }
+    }
+  
+    /* ===== Phase 3: Quick Reel ===== */
+    .quick-reel { margin: 6px 0 30px; }
+    .qr-head { display:flex; justify-content:space-between; align-items:center; margin-bottom: 12px; }
+    .qr-title { font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; }
+    .qr-title em { font-style: normal; color: var(--text-muted); font-family: var(--font-mono); font-size: .75rem; letter-spacing: .08em; }
+    .qr-nav { display:flex; gap:8px; }
+    .qr-arrow { width:38px; height:38px; border-radius:50%; border:1px solid var(--border-gold); background: var(--bg-card); color: var(--text-primary); cursor:pointer; font-size: 1rem; }
+    .qr-arrow:hover { border-color: var(--gold); color: var(--gold-light); }
+    .qr-track { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; padding-bottom: 4px; }
+    .qr-track::-webkit-scrollbar { display:none; }
+    .qr-card { position:relative; flex: 0 0 calc((100% - 14px * 3) / 4); aspect-ratio: 9 / 16; border-radius: 16px; overflow:hidden; scroll-snap-align:start; background: var(--bg-deep); border:1px solid var(--border); text-decoration:none; color: var(--text-primary); transition: border-color .2s ease, transform .2s ease; }
+    .qr-card:hover, .qr-card:focus-visible { border-color: var(--gold); transform: translateY(-2px); }
+    .qr-card video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .qr-shade { position:absolute; inset:0; background: linear-gradient(180deg, transparent 55%, rgba(5,9,11,.9)); }
+    .qr-txt { position:absolute; left:14px; right:14px; bottom:14px; display:flex; flex-direction:column; gap:2px; }
+    .qr-txt strong { font-family: var(--font-display); font-weight:600; font-size: 1.05rem; line-height:1.2; }
+    .qr-txt small { font-family: var(--font-mono); font-size: .7rem; letter-spacing: .06em; color: var(--gold-light); text-transform: uppercase; }
+    .qr-play { position:absolute; top:12px; right:12px; width:30px; height:30px; border-radius:50%; background: rgba(9,17,20,.7); border:1px solid rgba(var(--gold-rgb),.5); transition: opacity .2s ease; }
+    .qr-play::before { content:""; position:absolute; left:11px; top:8px; border-left:10px solid var(--gold); border-top:6px solid transparent; border-bottom:6px solid transparent; }
+    .qr-card.playing .qr-play { opacity: 0; }
+    .qr-progress { height:2px; background: rgba(255,255,255,.1); margin-top: 12px; border-radius: 2px; overflow:hidden; }
+    .qr-progress span { display:block; height:100%; background: var(--gold); transform-origin:left; transform: scaleX(.25); transition: transform .2s ease; }
+    @media (max-width: 860px) { .qr-card { flex-basis: 44%; } .qr-nav { display:none; } }
+    @media (max-width: 520px) { .qr-card { flex-basis: 58%; } }
+  
+    /* ===== Phase 4: stats, kinetic band, closing ===== */
+    .stats { display:grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0 0 28px; }
+    .stat { border:1px solid var(--border); background: var(--bg-card); border-radius: 16px; padding: 18px 18px 16px; }
+    .stat b { display:block; font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1; color: var(--gold); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+    .stat span { display:block; margin-top: 8px; color: var(--text-secondary); font-size: .88rem; }
+    .kinetic { overflow:hidden; padding: 36px 0 30px; border-top:1px solid var(--border); border-bottom:1px solid var(--border); margin: 10px 0 34px; }
+    .kin-row { display:flex; width:max-content; gap: .5em; font-family: var(--font-display); font-weight: 600; font-size: clamp(3rem, 9vw, 6.8rem); line-height: 1.05; text-transform: uppercase; letter-spacing: 0; }
+    .kin-row span { color: var(--gold); white-space: nowrap; }
+    .kin-row span.o { color: transparent; -webkit-text-stroke: 1.5px rgba(var(--gold-rgb), .55); }
+    .kin-a { animation: kinL 40s linear infinite; }
+    .kin-b { animation: kinR 46s linear infinite; margin-top: 6px; }
+    @keyframes kinL { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    @keyframes kinR { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+    .cta-headline { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.2rem, 6vw, 4.2rem) !important; line-height: 1.06; letter-spacing: -0.005em; word-spacing: 0.08em; }
+    .cta-headline .gold { color: var(--gold); font-style: italic; }
+    @media (max-width: 860px) { .stats { grid-template-columns: repeat(2, 1fr); } .kinetic { padding: 24px 0 20px; } }
+    .cta-row .cta-secondary { min-height: 50px; padding: 14px 22px; border-radius: 12px; }
+    @media (max-width: 520px) { .cta-row .cta-secondary { width: 100%; } }
+    @media (prefers-reduced-motion: reduce) { .kin-a, .kin-b { animation: none; } }
+  
+    /* ===== Phase 5: polish ===== */
+    .scroll-progress { position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 60; pointer-events: none; }
+    .scroll-progress span { display: block; height: 100%; background: var(--gold); transform-origin: left; transform: scaleX(0); }
+    body::after { content: ""; position: fixed; inset: 0; z-index: 70; pointer-events: none; opacity: .045; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+    .js .reveal.in { opacity: 1; transform: none; }
+    .cursor-ring { display: none; }
+    @media (hover: hover) and (pointer: fine) {
+      .cursor-ring { display: block; position: fixed; left: 0; top: 0; width: 34px; height: 34px; margin: -17px 0 0 -17px; border: 1.5px solid rgba(var(--gold-rgb), .7); border-radius: 50%; pointer-events: none; z-index: 80; opacity: 0; transition: width .2s ease, height .2s ease, margin .2s ease, opacity .2s ease, background .2s ease; }
+      .cursor-ring.on { opacity: 1; }
+      .cursor-ring.big { width: 54px; height: 54px; margin: -27px 0 0 -27px; background: rgba(var(--gold-rgb), .08); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .js .reveal { opacity: 1; transform: none; transition: none; }
+      .cursor-ring { display: none !important; }
+    }
+  
+    .reply-note { display:inline-flex; align-items:center; gap:8px; margin: 18px auto 0 !important; font-size: .86rem; color: var(--text-muted) !important; }
+    .rn-dot { width:7px; height:7px; border-radius:50%; background: var(--success); box-shadow: 0 0 8px rgba(52,211,153,.6); }
+  
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-bar"></span></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!--
+    =========================================================================
+    إعدادات سريعة لملفات الفيديوهات وملف الـ CV (عدّل الأسماء هنا فقط عند الرفع)
+    QUICK MEDIA CONFIG: Update the 6 video filenames below to match your
+    actual filenames inside your `media/` folder before deploying.
+    =========================================================================
+  -->
+  <script>
+    const PORTFOLIO_CONFIG = {
+      cvUrl: "Ahmed-Elbehary-CV.pdf", // اسم ملف الـ CV لو هترفعه جنب index.html (أو حط رابط Google Drive)
+      videos: {
+        dorak:         { src: "media/dorak.mp4", poster: "media/dorak-1.jpg" },
+        // stream = 1080p film served in chunks (each file under the 20 MB host limit); src = lighter fallback copy
+        multiplier:    { stream: "stream/ep1", src: "media/multiplier-sd.mp4", poster: "media/mult-1.jpg" },
+        danaOud:       { src: "media/dana-film.mp4",     poster: "media/dana-1.jpg" },
+        najdRoast:     { src: "media/najd-ad.mp4",       poster: "media/najd-1.jpg" },
+        yourVoice:     { stream: "stream/ep2", src: "media/yve-sd.mp4", poster: "media/yve-3.jpg" },
+        marinaHeights: { src: "media/marina.mp4",        poster: "media/marina-poster.jpg" }
+      }
+    };
+  </script>
+
+  <!-- Sticky Navigation & Category Filters -->
+  <nav class="topbar" aria-label="Portfolio navigation">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand-mini">
+        <span class="brand-dot"></span>
+        <span>Ahmed Elbehary</span>
+      </a>
+      <div class="site-nav" id="site-nav">
+        <a href="/medical/" class="filter-btn clinic-nav"><span class="pulse" aria-hidden="true"></span>For Clinics</a>
+        <a href="#work">Work</a>
+        <a href="#web-apps">Web Apps</a>
+        <a href="#how-i-work">How I Work</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="top" class="hero hero-v2">
+    <div class="container">
+      <div class="eyebrow">AI Video · Web Apps · Automation</div>
+      <h1 class="hero-headline" aria-label="From one photo to a full campaign.">
+        <span class="w" style="--i:0">From</span> <span class="w" style="--i:1">one</span> <span class="w" style="--i:2">photo</span> <span class="w" style="--i:3">to</span> <span class="w" style="--i:4">a</span> <span class="w" style="--i:5">full</span> <span class="w gold" style="--i:6">campaign.</span>
+      </h1>
+
+      <div id="showreel" class="hero-reel">
+        <div class="reel-shell">
+          <video id="reel-video" poster="media/showreel-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+          <script>(function(){var v=document.getElementById("reel-video");var small=window.matchMedia("(max-width: 899px)").matches||Math.min(window.innerWidth||9999,(screen&&screen.width)||9999)<900||(navigator.connection&&navigator.connection.saveData);v.src=small?"media/showreel-720.mp4":"media/showreel.mp4";})();</script>
+          <noscript><video src="media/showreel.mp4" poster="media/showreel-poster.jpg" controls muted playsinline></video></noscript>
+          <button id="reel-sound" class="reel-sound" type="button" aria-pressed="false"><span class="snd-dot" aria-hidden="true"></span><span class="snd-txt">Sound off</span></button>
+          <div class="reel-progress" aria-hidden="true"><span id="reel-bar"></span></div>
+        </div>
+        <div class="reel-meta">
+          <span><strong>Showreel</strong> · Najd Roast · Dana Oud · Marina Heights · The Multiplier · Your Voice · Dorak</span>
+          <a href="#work" class="cert-link">See the full projects ↓</a>
+        </div>
+      </div>
+
+      <div class="id-row">
+        <div class="avatar-wrap">
+          <img src="media/ahmed.jpg" alt="Ahmed Elbehary" />
+        </div>
+        <div class="id-text">
+          <p class="id-name">Ahmed Elbehary</p>
+          <p class="id-role">AI Video Producer &amp; Automation Builder · Cairo, working on Gulf hours</p>
+        </div>
+      </div>
+
+      <div class="hero-body">
+        <p class="hero-bio">
+          I make commercial AI videos, web apps and automations for brands and agencies in the GCC and Egypt. Every project below is a self-initiated concept production I made end to end, so you can judge the standard before we talk.
+        </p>
+
+        <div class="tags-row">
+          <span class="tag gold">Available for Remote &amp; Retainers</span>
+          <span class="tag">Arabic · English</span>
+          <span class="tag">GCC &amp; Egypt Markets</span>
+          <span class="tag">Egypt (Gulf Hours)</span>
+        </div>
+
+        <div class="offer-box">
+          <p class="offer-text"><strong>Free sample:</strong> Send one product photo, get a 10-second AI ad in 48 hours, free. Limited to 3 brands a month.</p>
+          <a class="cta-btn wa offer-btn" href="https://wa.me/201003206898?text=Hi%20Ahmed%2C%20I%27d%20like%20the%20free%2010-second%20sample%20ad.%20Here%20is%20my%20product%20photo%3A" target="_blank" rel="noopener">Get a free sample</a>
+        </div>
+
+        <div class="contact-bar">
+          <div class="contact-chip">
+            <div>
+              <div class="label">WhatsApp</div>
+              <a href="https://wa.me/201003206898" target="_blank" rel="noopener">+20 100 320 6898</a>
+            </div>
+            <button class="copy-btn" data-copy="+201003206898" type="button">Copy</button>
+          </div>
+
+          <div class="contact-chip">
+            <div>
+              <div class="label">Email</div>
+              <a href="mailto:ahmedelbehary504@gmail.com">ahmedelbehary504@gmail.com</a>
+            </div>
+            <button class="copy-btn" data-copy="ahmedelbehary504@gmail.com" type="button">Copy</button>
+          </div>
+
+          <a class="contact-chip" href="https://www.linkedin.com/in/ahmed-elbehary/" target="_blank" rel="noopener">
+            <div>
+              <div class="label">LinkedIn</div>
+              <span>in/ahmed-elbehary ↗</span>
+            </div>
+          </a>
+
+          <a class="contact-chip" href="https://github.com/ahmed-elbehary" target="_blank" rel="noopener">
+            <div>
+              <div class="label">GitHub</div>
+              <span>github.com/ahmed-elbehary ↗</span>
+            </div>
+          </a>
+
+          <a id="cv-download-btn" class="cta-secondary" href="Ahmed-Elbehary-CV.pdf" target="_blank" rel="noopener">
+            View &amp; Download CV ↓
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="marquee" aria-label="Services">
+    <div class="marquee-track">
+      <span>AI Video</span><i>•</i><span>Web Apps</span><i>•</i><span>Make Automations</span><i>•</i><span>Arabic Voice-over</span><i>•</i><span>Clinic Booking</span><i>•</i><span>Brand Films</span><i>•</i>
+      <span aria-hidden="true">AI Video</span><i aria-hidden="true">•</i><span aria-hidden="true">Web Apps</span><i aria-hidden="true">•</i><span aria-hidden="true">Make Automations</span><i aria-hidden="true">•</i><span aria-hidden="true">Arabic Voice-over</span><i aria-hidden="true">•</i><span aria-hidden="true">Clinic Booking</span><i aria-hidden="true">•</i><span aria-hidden="true">Brand Films</span><i aria-hidden="true">•</i>
+    </div>
+  </div>
+
+
+  <!-- Main Projects Section -->
+  <main id="work" class="container section">
+    <div class="section-header">
+      <div>
+        <span class="sec-label">01<b>/</b>Selected Work</span>
+        <h2 class="section-title">Selected Work</h2>
+        <p class="section-sub">Commercial AI production and stress-tested workflow automations.</p>
+        <p class="concept-line">Self-initiated concept work, made end to end to show the standard I deliver for your brand.</p>
+      </div>
+    </div>
+
+    <div class="quick-reel" aria-label="Quick reel of video projects">
+      <div class="qr-head">
+        <span class="qr-title">Quick Reel <em>· 6 productions</em></span>
+        <div class="qr-nav">
+          <button type="button" class="qr-arrow" data-dir="-1" aria-label="Previous">←</button>
+          <button type="button" class="qr-arrow" data-dir="1" aria-label="Next">→</button>
+        </div>
+      </div>
+      <div class="qr-track" id="qr-track">
+        <a class="qr-card" href="#najd-roast" aria-label="Najd Roast: Ramadan ad · 0:27. Jump to the full project">
+          <video muted loop playsinline preload="none" poster="media/najd-1.jpg" data-src="media/najd-ad.mp4"></video>
+          <span class="qr-shade" aria-hidden="true"></span>
+          <span class="qr-txt"><strong>Najd Roast</strong><small>Ramadan ad · 0:27</small></span>
+          <span class="qr-play" aria-hidden="true"></span>
+        </a>
+        <a class="qr-card" href="#dana-oud" aria-label="Dana Oud: Fragrance film · 0:18. Jump to the full project">
+          <video muted loop playsinline preload="none" poster="media/dana-1.jpg" data-src="media/dana-film.mp4"></video>
+          <span class="qr-shade" aria-hidden="true"></span>
+          <span class="qr-txt"><strong>Dana Oud</strong><small>Fragrance film · 0:18</small></span>
+          <span class="qr-play" aria-hidden="true"></span>
+        </a>
+        <a class="qr-card" href="#marina-heights" aria-label="Marina Heights: Bilingual presenter · 0:26. Jump to the full project">
+          <video muted loop playsinline preload="none" poster="media/marina-poster.jpg" data-src="media/marina.mp4"></video>
+          <span class="qr-shade" aria-hidden="true"></span>
+          <span class="qr-txt"><strong>Marina Heights</strong><small>Bilingual presenter · 0:26</small></span>
+          <span class="qr-play" aria-hidden="true"></span>
+        </a>
+        <a class="qr-card" href="#the-multiplier" aria-label="The Multiplier: Short film · 3:11. Jump to the full project">
+          <video muted loop playsinline preload="none" poster="media/mult-1.jpg" data-src="media/multiplier-sd.mp4"></video>
+          <span class="qr-shade" aria-hidden="true"></span>
+          <span class="qr-txt"><strong>The Multiplier</strong><small>Short film · 3:11</small></span>
+          <span class="qr-play" aria-hidden="true"></span>
+        </a>
+        <a class="qr-card" href="#your-voice-everywhere" aria-label="Your Voice, Everywhere: Short film · 1:20. Jump to the full project">
+          <video muted loop playsinline preload="none" poster="media/yve-1.jpg" data-src="media/yve-sd.mp4"></video>
+          <span class="qr-shade" aria-hidden="true"></span>
+          <span class="qr-txt"><strong>Your Voice, Everywhere</strong><small>Short film · 1:20</small></span>
+          <span class="qr-play" aria-hidden="true"></span>
+        </a>
+        <a class="qr-card" href="#dorak" aria-label="Dorak: Vertical short · 1:24. Jump to the full project">
+          <video muted loop playsinline preload="none" poster="media/dorak-1.jpg" data-src="media/dorak.mp4"></video>
+          <span class="qr-shade" aria-hidden="true"></span>
+          <span class="qr-txt"><strong>Dorak</strong><small>Vertical short · 1:24</small></span>
+          <span class="qr-play" aria-hidden="true"></span>
+        </a>
+      </div>
+      <div class="qr-progress" aria-hidden="true"><span id="qr-bar"></span></div>
+    </div>
+
+    <div class="stats" aria-label="At a glance">
+      <div class="stat"><b data-count="6">6</b><span>AI video productions</span></div>
+      <div class="stat"><b data-count="4">4</b><span>Automation workflows</span></div>
+      <div class="stat"><b data-count="3">3</b><span>Verified certificates</span></div>
+      <div class="stat"><b data-count="48" data-suffix="h">48h</b><span>Free sample turnaround</span></div>
+    </div>
+
+    <div class="work-filters" role="tablist" aria-label="Filter projects">
+      <button class="filter-btn active" data-filter="all" type="button">All Work</button>
+      <button class="filter-btn" data-filter="video" type="button">Films &amp; Commercials</button>
+      <button class="filter-btn" data-filter="campaign" type="button">Campaigns</button>
+      <button class="filter-btn" data-filter="automation" type="button">AI Automations</button>
+    </div>
+
+    <div class="projects-stack">
+
+      <!-- 3. NAJD ROAST (Elevated to #3 — Full Seasonal Campaign) -->
+      <article id="najd-roast" class="project-card" data-category="video campaign">
+        <div class="card-top">
+          <div>
+            <div class="badge-row">
+              <span class="badge spec">Concept Campaign</span>
+              <span class="badge">Saudi Specialty Coffee</span>
+            </div>
+            <h3 class="project-title">Najd Roast — Ramadan</h3>
+            <div class="project-ar ar">قهوة نجد · حملة رمضان</div>
+          </div>
+          <span class="duration-pill">Ramadan Video Ad · 0:27</span>
+        </div>
+
+        <div class="media-block">
+          <div class="video-shell vertical">
+            <video data-video-key="najdRoast" controls playsinline preload="none"></video>
+            <div class="video-caption-bar">
+              <span><strong>Ramadan Video Ad · 27 s</strong> — Sunset over Riyadh, brass dallah pour, iftar table, and crescent-moon end card with Arabic voice-over.</span>
+            </div>
+          </div>
+
+          <div class="gallery cols-4">
+            <div class="gallery-item ratio-4-5"><img src="media/najd-1.jpg" alt="Najd Roast coffee bag beside brass dallah and lantern at sunset" loading="lazy" /></div>
+            <div class="gallery-item ratio-4-5"><img src="media/najd-2.jpg" alt="Najd Roast suhoor scene before dawn" loading="lazy" /></div>
+            <div class="gallery-item ratio-4-5"><img src="media/najd-3.jpg" alt="Family gathering over coffee and dates" loading="lazy" /></div>
+            <div class="gallery-item ratio-4-5"><img src="media/najd-4.jpg" alt="Najd Roast Eid gift box" loading="lazy" /></div>
+          </div>
+        </div>
+
+        <p class="lead-text">
+          A Ramadan campaign for a Saudi coffee brand: four campaign visuals and a 27-second ad, all in one navy-and-gold look.
+        </p>
+        <details class="more">
+          <summary>Details</summary>
+          <div class="more-body">
+        <div class="capabilities-bar">
+          <span class="cap-title">Core Capabilities:</span>
+          <span class="cap-pill">GCC Seasonal Art Direction</span>
+          <span class="cap-pill">Unified Packaging &amp; Brand Palette</span>
+          <span class="cap-pill">Hybrid Image-to-Video &amp; Text-to-Video</span>
+          <span class="cap-pill">Arabic Commercial Narration</span>
+        </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- 2. DANA OUD (Elevated to #2 for Agencies — Commercial Luxury Grade) -->
+      <article id="dana-oud" class="project-card" data-category="video campaign">
+        <div class="card-top">
+          <div>
+            <div class="badge-row">
+              <span class="badge spec">Commercial Concept</span>
+              <span class="badge">Emirati Luxury Fragrance</span>
+            </div>
+            <h3 class="project-title">Dana Oud</h3>
+            <div class="project-ar ar">عطر دانة عود</div>
+          </div>
+          <span class="duration-pill">Fragrance Film · 0:18</span>
+        </div>
+
+        <div class="media-block">
+          <div class="video-shell vertical">
+            <video data-video-key="danaOud" controls playsinline preload="none"></video>
+            <div class="video-caption-bar">
+              <span><strong>Fragrance Film · 18 s</strong> — Three luxury stills animated into seamless commercial shots with voice-over. No camera, no studio.</span>
+            </div>
+          </div>
+
+          <div class="gallery cols-3">
+            <div class="gallery-item ratio-4-5"><img src="media/dana-1.jpg" alt="Dana Oud bottle on wet black stone" loading="lazy" /></div>
+            <div class="gallery-item ratio-4-5"><img src="media/dana-2.jpg" alt="Dana Oud bottle on desert sand at sunset" loading="lazy" /></div>
+            <div class="gallery-item ratio-4-5"><img src="media/dana-3.jpg" alt="Close-up of the engraved gold cap" loading="lazy" /></div>
+          </div>
+        </div>
+
+        <p class="lead-text">
+          Three luxury product stills — amber glass, an engraved gold cap and oud smoke — animated into an 18-second fragrance film with voice-over.
+        </p>
+        <details class="more">
+          <summary>Details</summary>
+          <div class="more-body">
+        <div class="capabilities-bar">
+          <span class="cap-title">Core Capabilities:</span>
+          <span class="cap-pill">Luxury Product Art Direction</span>
+          <span class="cap-pill">Packaging &amp; Typography Consistency</span>
+          <span class="cap-pill">Image-to-Video Commercial Animation</span>
+          <span class="cap-pill">Voice-Over &amp; Post-Production</span>
+        </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- 5. MARINA HEIGHTS (Bilingual AI Presenter) -->
+      <article id="marina-heights" class="project-card" data-category="video">
+        <div class="card-top">
+          <div>
+            <div class="badge-row">
+              <span class="badge spec">Concept Listing</span>
+              <span class="badge">Dubai Real Estate</span>
+            </div>
+            <h3 class="project-title">Marina Heights</h3>
+            <div class="project-ar ar">مذيعة أفاتار بلغتين</div>
+          </div>
+          <span class="duration-pill">Bilingual Presenter · 0:26</span>
+        </div>
+
+        <div class="media-block">
+          <div class="video-shell vertical">
+            <video data-video-key="marinaHeights" controls playsinline preload="none"></video>
+            <div class="video-caption-bar">
+              <span><strong>Bilingual Presenter · 26 s</strong> — English then Arabic, closing on "Book your viewing today" as voice-over and on-screen CTA.</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="lead-text">
+          A two-bedroom Dubai Marina listing video delivered by the exact same AI presenter in both English and Arabic, enabling one property campaign to convert local and international buyers without reshoots.
+        </p>
+
+        <details class="more">
+          <summary>Details</summary>
+          <div class="more-body">
+
+        <ol class="process-list">
+          <li>Generated the Arabic presenter cut directly from the approved listing script.</li>
+          <li>Locked the presenter's first reference frame to generate the English version with identical wardrobe, lighting, and setting.</li>
+          <li>Edited the pacing for clarity and added a direct conversion call-to-action on screen and in voice-over.</li>
+        </ol>
+                  <div class="capabilities-bar">
+          <span class="cap-title">Core Capabilities:</span>
+          <span class="cap-pill">Bilingual AI Presenter Production</span>
+          <span class="cap-pill">First-Frame Identity Lock</span>
+          <span class="cap-pill">Direct-Response CTA Editing</span>
+        </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- 1. THE MULTIPLIER (Flagship Film — Visual First) -->
+      <article id="the-multiplier" class="project-card" data-category="video">
+        <div class="card-top">
+          <div>
+            <div class="badge-row">
+              <span class="badge flagship">Flagship Project</span>
+              <span class="badge">AI Short Film · Brand Storytelling</span>
+            </div>
+            <h3 class="project-title">The Multiplier</h3>
+            <div class="project-ar ar">اضرب نفسك في عشرة</div>
+          </div>
+          <span class="duration-pill">Episode 01 · 3:11 · 1080p</span>
+        </div>
+
+        <!-- Visuals First -->
+        <div class="media-block">
+          <div class="video-shell">
+            <video data-video-key="multiplier" controls playsinline preload="none"></video>
+            <div class="video-caption-bar">
+              <span><strong>The Multiplier · 3:11</strong> — Full cut · Arabic voice-over, English subtitles</span>
+              <a class="ext-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7530243206488391681/" target="_blank" rel="noopener">
+                Watch portfolio cut on LinkedIn →
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery cols-4">
+            <div class="gallery-item ratio-16-9"><img src="media/mult-1.jpg" alt="Karim in his dark-wood perfume boutique holding the square amber bottle" loading="lazy" /></div>
+            <div class="gallery-item ratio-16-9"><img src="media/mult-2.jpg" alt="The amber perfume bottle on golden silk" loading="lazy" /></div>
+            <div class="gallery-item ratio-16-9"><img src="media/mult-3.jpg" alt="Karim reading a holographic world map of campaign data" loading="lazy" /></div>
+            <div class="gallery-item ratio-16-9"><img src="media/mult-4.jpg" alt="Karim surrounded by nine golden silhouettes" loading="lazy" /></div>
+          </div>
+        </div>
+
+        <p class="lead-text">
+          A 3-minute short film about Karim, the owner of a small perfume brand, and how AI changes the way he creates, automates and decides.
+        </p>
+
+        <details class="more">
+          <summary>Details</summary>
+          <div class="more-body">
+
+        <div class="pillars-grid">
+          <div class="pillar">
+            <div class="pillar-num">01</div>
+            <h4>Creativity</h4>
+            <p>Studio-quality product visuals and cinematic video without a physical studio.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">02</div>
+            <h4>Automation</h4>
+            <p>Campaign posts drafted, designed, and scheduled across platforms automatically.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">03</div>
+            <h4>Decision</h4>
+            <p>Structured campaign insights showing what converts and when to launch.</p>
+          </div>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-box"><div class="metric-val">30+</div><div class="metric-label">AI shots with one consistent cast &amp; bottle</div></div>
+          <div class="metric-box"><div class="metric-val">3</div><div class="metric-label">Narrative chapters in one cohesive film</div></div>
+          <div class="metric-box"><div class="metric-val">−14 LUFS</div><div class="metric-label">Broadcast-ready audio mastering</div></div>
+          <div class="metric-box"><div class="metric-val">2 Cuts</div><div class="metric-label">Portfolio cut &amp; full cut produced</div></div>
+        </div>
+
+        <ol class="process-list">
+          <li>Built a strict script, shot list, and visual consistency bible: one face for Karim, one amber bottle, and one boutique across 30+ shots.</li>
+          <li>Generated reference-locked video shots to keep character identity, lighting, and product geometry stable across cuts.</li>
+          <li>Produced Egyptian Arabic narration, original music score, and six custom sound effects.</li>
+          <li>Edited, color-graded, and subtitled in English with line-by-line audio sync and final broadcast mixing to −14 LUFS.</li>
+        </ol>
+                  <div class="capabilities-bar">
+          <span class="cap-title">Core Capabilities:</span>
+          <span class="cap-pill">Narrative Script &amp; Shot Direction</span>
+          <span class="cap-pill">Character &amp; Product Consistency</span>
+          <span class="cap-pill">AI Video &amp; Sound Design</span>
+          <span class="cap-pill">Color Grading &amp; Broadcast-Ready Sound</span>
+        </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- 4. YOUR VOICE, EVERYWHERE (AI Short Film — Real Estate GCC) -->
+      <article id="your-voice-everywhere" class="project-card" data-category="video">
+        <div class="card-top">
+          <div>
+            <div class="badge-row">
+              <span class="badge flagship">AI Film Series · Ep 02</span>
+              <span class="badge">Real Estate · GCC</span>
+            </div>
+            <h3 class="project-title">Your Voice, Everywhere</h3>
+            <div class="project-ar ar">صوتك في كل مكان</div>
+          </div>
+          <span class="duration-pill">Episode 02 · 1:20 · 1080p</span>
+        </div>
+
+        <div class="media-block">
+          <div class="video-shell">
+            <video data-video-key="yourVoice" controls playsinline preload="none"></video>
+            <div class="video-caption-bar">
+              <span><strong>Your Voice, Everywhere · 1:20</strong> — Full cut · Arabic voice-over, English subtitles</span>
+            </div>
+          </div>
+
+          <div class="gallery cols-4">
+            <div class="gallery-item ratio-16-9"><img src="media/yve-1.jpg" alt="Youssef opening the curtain of an apartment over Dubai Marina" loading="lazy" /></div>
+            <div class="gallery-item ratio-16-9"><img src="media/yve-2.jpg" alt="Youssef facing his teal hologram digital twin in his office" loading="lazy" /></div>
+            <div class="gallery-item ratio-16-9"><img src="media/yve-3.jpg" alt="Four phones on a desk showing the same digital twin in four languages" loading="lazy" /></div>
+            <div class="gallery-item ratio-16-9"><img src="media/yve-4.jpg" alt="Youssef and his digital twin touching palms" loading="lazy" /></div>
+          </div>
+        </div>
+
+        <p class="lead-text">
+          A Dubai Marina broker turns one photo and one minute of his voice into a digital twin that presents his listings in four languages, day and night.
+        </p>
+
+        <details class="more">
+          <summary>Details</summary>
+          <div class="more-body">
+
+        <div class="pillars-grid">
+          <div class="pillar">
+            <div class="pillar-num">01</div>
+            <h4>Voice</h4>
+            <p>One photo and one minute of voice create an on-brand digital twin.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">02</div>
+            <h4>Languages</h4>
+            <p>One script presented seamlessly in four languages, including Gulf Arabic.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">03</div>
+            <h4>Always On</h4>
+            <p>Listing videos ready before noon, with instant responses for late-night buyers.</p>
+          </div>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-box"><div class="metric-val">1</div><div class="metric-label">Locked face reference across every shot</div></div>
+          <div class="metric-box"><div class="metric-val">4</div><div class="metric-label">Locations under one unified color grade</div></div>
+          <div class="metric-box"><div class="metric-val">5 / 5</div><div class="metric-label">Quality check passed by every shot</div></div>
+          <div class="metric-box"><div class="metric-val">−14 LUFS</div><div class="metric-label">Broadcast mix (5–8 LU dynamic range)</div></div>
+        </div>
+
+        <ol class="process-list">
+          <li>Produced on a repeatable template: creative brief, character &amp; location bible, script, shot sheet, edit, and weighted QA scoring.</li>
+          <li>Maintained one locked face reference for Youssef and his teal hologram twin across four lit locations (office, apartment, Saudi majlis, and Dubai Marina from night to sunrise).</li>
+          <li>Mastered Egyptian Arabic narration, original score, and sound design to −14 LUFS with a 5–8 LU dynamic range.</li>
+        </ol>
+                  <div class="capabilities-bar">
+          <span class="cap-title">Core Capabilities:</span>
+          <span class="cap-pill">Repeatable Production Pipeline</span>
+          <span class="cap-pill">Multi-Location Lighting Continuity</span>
+          <span class="cap-pill">5-Point Shot QA</span>
+          <span class="cap-pill">Broadcast Audio Engineering</span>
+        </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- DORAK (Vertical Animated Short) -->
+      <article id="dorak" class="project-card" data-category="video">
+        <div class="card-top">
+          <div>
+            <div class="badge-row">
+              <span class="badge">AI Animated Short · Gen Z</span>
+            </div>
+            <h3 class="project-title">Dorak — Your Turn</h3>
+            <div class="project-ar ar">دورك</div>
+          </div>
+          <span class="duration-pill">Short Film · 1:24 · Vertical</span>
+        </div>
+
+        <div class="media-block">
+          <div class="video-shell vertical">
+            <video data-video-key="dorak" controls playsinline preload="none"></video>
+            <div class="video-caption-bar">
+              <span><strong>Dorak · 1:24</strong> — Vertical 9:16 for mobile · Arabic voice-over, Arabic subtitles</span>
+            </div>
+          </div>
+
+          <div class="gallery cols-4">
+            <div class="gallery-item ratio-4-5"><img src="media/dorak-1.jpg" alt="A hologram bursting out of a phone in a dark bedroom while a 30-second timer counts down" loading="lazy" /></div>
+            <div class="gallery-item ratio-4-5"><img src="media/dorak-2.jpg" alt="The young man in a yellow hoodie surrounded by blue hologram figures" loading="lazy" /></div>
+            <div class="gallery-item ratio-4-5"><img src="media/dorak-3.jpg" alt="A golden hand carving glowing symbols into a stone wall" loading="lazy" /></div>
+            <div class="gallery-item ratio-4-5"><img src="media/dorak-4.jpg" alt="The same room in daylight, the young man editing his own video at a desk" loading="lazy" /></div>
+          </div>
+        </div>
+
+        <p class="lead-text">
+          A vertical animated short for Gen Z: a 30-second phone challenge turns a dark bedroom into a story about people who wrote their own history, and ends by handing the challenge to the viewer — «دورك», your turn.
+        </p>
+
+        <details class="more">
+          <summary>Details</summary>
+          <div class="more-body">
+
+        <div class="pillars-grid">
+          <div class="pillar">
+            <div class="pillar-num">01</div>
+            <h4>Challenge</h4>
+            <p>A 30-second countdown on screen hooks the viewer from the first frame.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">02</div>
+            <h4>Identity</h4>
+            <p>Blue holograms give way to gold-lit walls: people have always written their own story.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">03</div>
+            <h4>Story</h4>
+            <p>He opens the laptop and makes his first video. Then it is the viewer's turn.</p>
+          </div>
+        </div>
+                  <div class="capabilities-bar">
+          <span class="cap-title">Core Capabilities:</span>
+          <span class="cap-pill">Vertical-First Storytelling</span>
+          <span class="cap-pill">3D-Animated Character Consistency</span>
+          <span class="cap-pill">Hologram &amp; Light Effects Direction</span>
+          <span class="cap-pill">Arabic Voice-Over &amp; Subtitles</span>
+        </div>
+          </div>
+        </details>
+      </article>
+
+      <div class="group-label project-card-label" data-category="automation">
+        <h3>AI Automations</h3>
+        <p>Workflows built in Make. A human reviews every client-facing output before it goes out.</p>
+      </div>
+
+      <!-- 7. CORPORATE TRAINING REQUESTS (Flagship Automation + Interactive Live Output) -->
+      <article id="training-automation" class="project-card" data-category="automation">
+        <div class="card-top">
+          <div>
+            <div class="badge-row">
+              <span class="badge flagship">Flagship Automation</span>
+              <span class="badge">B2B Lead Routing &amp; Fault Tolerance</span>
+            </div>
+            <h3 class="project-title">Corporate Training Requests</h3>
+            <div class="project-ar ar">أتمتة طلبات تدريب الشركات</div>
+          </div>
+          <span class="duration-pill">2 Scenarios · 0 Requests Lost</span>
+        </div>
+
+        <p class="lead-text">
+          Companies fill in one form; two automated scenarios filter the requests, send each one to the right team by company size, and email management a weekly summary. No request was lost in failure tests.
+        </p>
+
+        <p class="flow-problem"><span>Problem</span>Training requests got lost in one shared inbox.</p>
+        <div class="auto-flow">Form → Filter → Router → Sheets → Email</div>
+        <p class="flow-result"><span>Result</span>Every request reaches the right team by company size, and nothing is lost when a step fails.</p>
+
+                <div class="gallery cols-3" style="margin: 18px 0 4px;">
+          <div>
+            <div class="gallery-item ratio-16-9"><img src="media/training-scenario.jpg" alt="Routing scenario with filter, 3-way router, and iterator" loading="lazy" /></div>
+            <p class="gallery-caption">Test run: 3 requests routed cleanly by size; enterprise courses expanded into individual rows.</p>
+          </div>
+          <div>
+            <div class="gallery-item ratio-16-9"><img src="media/training-error.jpg" alt="Failure stress-test showing caught Google Sheets error saved for retry" loading="lazy" /></div>
+            <p class="gallery-caption">Failure test: sheet tab renamed intentionally — error caught, alert sent, request queued &amp; replayed with zero loss.</p>
+          </div>
+          <div>
+            <div class="gallery-item ratio-16-9"><img src="media/training-report.jpg" alt="Sunday weekly report aggregator scenario" loading="lazy" /></div>
+            <p class="gallery-caption">Sunday 9:00 report: 8 real requests summed automatically, 2 test entries filtered out.</p>
+          </div>
+        </div>
+
+        <details class="more">
+          <summary>Details</summary>
+          <div class="more-body">
+
+        <div class="metrics-grid">
+          <div class="metric-box"><div class="metric-val">2</div><div class="metric-label">Synchronized automation scenarios</div></div>
+          <div class="metric-box"><div class="metric-val">3 Routes</div><div class="metric-label">Auto-routed by company headcount</div></div>
+          <div class="metric-box"><div class="metric-val">0 Lost</div><div class="metric-label">Requests lost during failure stress-test</div></div>
+          <div class="metric-box"><div class="metric-val">Pre-Filter</div><div class="metric-label">Drops test entries before consuming operations</div></div>
+        </div>
+
+        <!-- Interactive Live Output Preview from Actual Test Data -->
+        <div class="live-output-box">
+          <div class="live-output-head">
+            <span class="live-badge"><span class="live-dot"></span> Verified Output Preview (Sample Data)</span>
+            <div class="sheet-tabs" role="tablist">
+              <button class="sheet-tab active" data-sheet="small" type="button">شركات صغيرة: حتى 20 موظف</button>
+              <button class="sheet-tab" data-sheet="medium" type="button">شركات متوسطة: من 21 لـ 100 موظف</button>
+              <button class="sheet-tab" data-sheet="large" type="button">شركات كبيرة: أكتر من 100 موظف</button>
+              <button class="sheet-tab" data-sheet="plan" type="button">خطة التدريب (Iterator)</button>
+            </div>
+          </div>
+
+          <div class="sheet-panel active ar" data-panel="small">
+            <table class="data-table">
+              <thead>
+                <tr><th>اسم الشركة</th><th>المسؤول</th><th>عدد المتدربين</th><th>ميعاد البداية</th><th>تاريخ الطلب</th><th>الإجراء التلقائي</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>شركة النيل للمقاولات</td><td>أحمد سمير</td><td>12</td><td>01/12/2026</td><td>17/11/2026 22:15</td><td>إرسال Welcome Email فوري</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="sheet-panel ar" data-panel="medium">
+            <table class="data-table">
+              <thead>
+                <tr><th>اسم الشركة</th><th>المسؤول</th><th>عدد المتدربين</th><th>ميعاد البداية</th><th>تاريخ الطلب</th><th>الإجراء التلقائي</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>شركة الدلتا للأغذية</td><td>منى حسن</td><td>60</td><td>15/12/2026</td><td>17/11/2026 22:15</td><td>تحويل لفريق المبيعات (Fallback Route)</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="sheet-panel ar" data-panel="large">
+            <table class="data-table">
+              <thead>
+                <tr><th>اسم الشركة</th><th>المسؤول</th><th>عدد المتدربين</th><th>ميعاد البداية</th><th>تاريخ الطلب</th><th>الإجراء التلقائي</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>مجموعة الأهرام</td><td>كريم عادل</td><td>250</td><td>05/01/2027</td><td>17/11/2026 22:15</td><td>تصعيد للإدارة + تفكيك الكورسات بالـ Iterator</td></tr>
+                <tr><td>مجموعة السويدي</td><td>هشام فؤاد</td><td>180</td><td>01/02/2027</td><td>17/11/2026 22:23</td><td>تصعيد للإدارة + تفكيك الكورسات بالـ Iterator</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="sheet-panel ar" data-panel="plan">
+            <table class="data-table">
+              <thead>
+                <tr><th>اسم الشركة</th><th>الكورس المطلوب (صف منفصل لكل كورس)</th><th>عدد المتدربين</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>مجموعة الأهرام</td><td>أساسيات الذكاء الاصطناعي</td><td>250</td></tr>
+                <tr><td>مجموعة الأهرام</td><td>صناعة المحتوى والتسويق بالذكاء الاصطناعي</td><td>250</td></tr>
+                <tr><td>مجموعة الأهرام</td><td>الأتمتة بـ Make</td><td>250</td></tr>
+                <tr><td>مجموعة السويدي</td><td>أساسيات الذكاء الاصطناعي</td><td>180</td></tr>
+                <tr><td>مجموعة السويدي</td><td>الأتمتة بـ Make</td><td>180</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+                  <div class="capabilities-bar">
+          <span class="cap-title">Core Capabilities:</span>
+          <span class="cap-pill">Conditional Lead Routing</span>
+          <span class="cap-pill">Array Iteration &amp; Data Normalization</span>
+          <span class="cap-pill">Error Handling &amp; Retry Queues</span>
+          <span class="cap-pill">Scheduled Executive Reporting</span>
+        </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- 8. MORE AI AUTOMATIONS (Human-in-the-Loop Suite) -->
+      <article id="more-automations" class="project-card" data-category="automation">
+        <div class="card-top">
+          <div>
+            <div class="badge-row">
+              <span class="badge spec">Human-in-the-Loop Architecture</span>
+              <span class="badge">Agency Operations</span>
+            </div>
+            <h3 class="project-title">AI Operations Suite</h3>
+            <div class="project-ar ar">أنظمة أتمتة بضوابط ومراجعة بشرية</div>
+          </div>
+          <span class="duration-pill">3 More Workflows</span>
+        </div>
+
+        <p class="lead-text">
+          Three more modular workflows, on top of the flagship above, connecting spreadsheets, cloud storage, and email with an AI processing layer — engineered with strict guardrails so a human reviews every client-facing output before it goes out.
+        </p>
+
+        <div class="auto-grid">
+          <div class="auto-card">
+            <div class="auto-card-img"><img src="media/auto-content-factory.jpg" alt="Content Factory workflow diagram" loading="lazy" /></div>
+            <div class="auto-card-body">
+              
+              <h4>Content Factory</h4>
+              <p class="flow-problem"><span>Problem</span>Writing bilingual posts and making visuals one by one takes hours every week.</p>
+              <div class="auto-flow">Sheets → AI → Image → Drive → Sheets</div>
+              <p>One row in a sheet (idea, brand, platform) automatically generates bilingual copy and a visual asset saved to Drive.</p>
+              <p class="flow-result"><span>Result</span>Each sheet row becomes ready-to-review Arabic and English copy plus a visual saved to Drive.</p>
+              <div class="output-schema">
+                <div class="output-schema-title">Delivered Per Row</div>
+                <ul>
+                  <li>Arabic &amp; English captions tailored to platform</li>
+                  <li>5 targeted hashtags</li>
+                  <li>Generated product visual saved to Drive with link logged back</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="auto-card">
+            <div class="auto-card-img"><img src="media/auto-reply.jpg" alt="Auto Reply workflow diagram" loading="lazy" /></div>
+            <div class="auto-card-body">
+              
+              <h4>Auto Reply with Guardrails</h4>
+              <p class="flow-problem"><span>Problem</span>Inquiries wait in the inbox until someone has time to answer them.</p>
+              <div class="auto-flow">Form → AI → Gmail Draft → Sheets</div>
+              <p>Classifies every inquiry by language, service, and urgency, then saves a draft reply in the client's language — zero hallucinated prices or deadlines.</p>
+              <p class="flow-result"><span>Result</span>Every inquiry gets a tagged, ready-to-review draft in the client’s language, with no invented prices or deadlines.</p>
+              <div class="output-schema">
+                <div class="output-schema-title">Delivered Per Inquiry</div>
+                <ul>
+                  <li>Structured tags: Language · Service · Urgency</li>
+                  <li>Ready-to-review Gmail draft (never auto-sent)</li>
+                  <li>Strict guardrail: no invented pricing or ETAs</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="auto-card">
+            <div class="auto-card-img"><img src="media/auto-reviews.jpg" alt="Weekly Reviews Summary workflow diagram" loading="lazy" /></div>
+            <div class="auto-card-body">
+              
+              <h4>Weekly Reviews Summary</h4>
+              <p class="flow-problem"><span>Problem</span>Customer reviews pile up and nobody has time to read them all.</p>
+              <div class="auto-flow">Every Sunday 9:00 · Sheets → AI → Email</div>
+              <p>Digests customer reviews automatically and emails management a concise one-page Arabic brief every Sunday morning.</p>
+              <p class="flow-result"><span>Result</span>Management gets a one-page Arabic brief every Sunday with the main praise, complaints and actions.</p>
+              <div class="output-schema">
+                <div class="output-schema-title">Weekly Executive Brief</div>
+                <ul>
+                  <li>Overall sentiment &amp; top customer praise</li>
+                  <li>Recurring complaints &amp; 3 concrete action items</li>
+                  <li>2 high-priority reviews flagged for direct reply</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Verified Certifications -->
+  <!-- Web Apps -->
+  <div class="kinetic" aria-hidden="true">
+    <div class="kin-row kin-a"><span>Video</span><span class="o">Web</span><span>Automation</span><span class="o">Video</span><span>Web</span><span class="o">Automation</span><span>Video</span><span class="o">Web</span><span>Automation</span><span class="o">Video</span><span>Web</span><span class="o">Automation</span></div>
+    <div class="kin-row kin-b"><span class="o">Automation</span><span>Web</span><span class="o">Video</span><span>Automation</span><span class="o">Web</span><span>Video</span><span class="o">Automation</span><span>Web</span><span class="o">Video</span><span>Automation</span><span class="o">Web</span><span>Video</span></div>
+  </div>
+
+  <section id="web-apps" class="container section" style="padding-top: 8px;">
+    <div class="section-header">
+      <div>
+        <span class="sec-label">02<b>/</b>Web Apps</span>
+        <h2 class="section-title">Web Apps — From Idea to Live Product</h2>
+        <p class="section-sub">I take a web app from an empty domain to a live product on my own, on a modern stack that stays fast and affordable to run.</p>
+      </div>
+    </div>
+    <div class="web-steps">
+      <div class="step-card"><div class="step-num">01</div><h3>Scope</h3><p>A one-page brief: who uses it, the core features, and what “done” looks like.</p></div>
+      <div class="step-card"><div class="step-num">02</div><h3>Domain</h3><p>I buy, register and connect your domain, so the app lives on your brand from day one.</p></div>
+      <div class="step-card"><div class="step-num">03</div><h3>Database &amp; accounts</h3><p>Data and user sign-in on Supabase.</p></div>
+      <div class="step-card"><div class="step-num">04</div><h3>Build</h3><p>Built feature by feature with Claude Code, with every change versioned on GitHub.</p></div>
+      <div class="step-card"><div class="step-num">05</div><h3>Emails</h3><p>Sign-up, notification and receipt emails sent through Resend.</p></div>
+      <div class="step-card"><div class="step-num">06</div><h3>Launch</h3><p>Deployed on Vercel, with a preview link for each change before it goes live on your domain.</p></div>
+      <div class="step-card"><div class="step-num">07</div><h3>Handover</h3><p>You get full access to every account and a short guide to run it.</p></div>
+    </div>
+    <p class="stack-line">Stack: Supabase · Vercel · Resend · GitHub · Claude Code</p>
+    <a class="clinic-card" href="/medical/">
+      <span class="clinic-tag">For clinics &amp; medical centers</span>
+      <strong>Try a live booking demo for a dental clinic</strong>
+      <span class="clinic-sub">Patients book from their phone, the front desk sees it instantly. Arabic, mobile-first, demo data only.</span>
+      <span class="clinic-go">Open the clinic demo →</span>
+    </a>
+    <p class="code-link"><a href="https://github.com/ahmed-elbehary/clinic-booking-demo" target="_blank" rel="noopener">View the code on GitHub ↗</a></p>
+  </section>
+
+  <!-- How I Work -->
+  <section id="how-i-work" class="container section" style="padding-top: 8px;">
+    <div class="section-header">
+      <div>
+        <span class="sec-label">03<b>/</b>How I Work</span>
+        <h2 class="section-title">How I Work</h2>
+        <p class="section-sub">A clear path from brief to final files.</p>
+      </div>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card"><div class="step-num">01</div><h3>Brief &amp; script</h3><p>We agree on the goal, the audience and the message. I write the script and the shot list for your approval before anything is generated.</p></div>
+      <div class="step-card"><div class="step-num">02</div><h3>Production</h3><p>Visuals, video, voice-over, music and sound, with the same face, product and look locked from the first shot to the last.</p></div>
+      <div class="step-card"><div class="step-num">03</div><h3>Delivery &amp; revisions</h3><p>You review the cut, I apply your notes, and you receive final files ready for each platform.</p></div>
+    </div>
+
+    <h3 class="sub-title">What I deliver</h3>
+    <div class="pack-grid">
+      <div class="pack-card"><span class="pack-tag">Ads</span><h3>Product &amp; social ads</h3><ul><li>15–30 second ads for a product or season</li><li>9:16, 1:1 and 16:9 versions</li><li>Arabic or English voice-over and subtitles</li></ul></div>
+      <div class="pack-card"><span class="pack-tag">Films</span><h3>Brand films</h3><ul><li>1–3 minute story-driven films</li><li>Script, characters and consistent look</li><li>Original music and finished sound mix</li></ul></div>
+      <div class="pack-card"><span class="pack-tag">Automation</span><h3>Workflow automations</h3><ul><li>Lead routing, content and reply workflows</li><li>Built in Make with Google Sheets and email</li><li>Error handling and a short handover guide</li></ul></div>
+    </div>
+  </section>
+
+  <section id="certifications" class="container section" style="padding-top: 8px;">
+    <div class="section-header">
+      <div>
+        <div class="eyebrow">Credentials</div>
+        <span class="sec-label">04<b>/</b>Certifications</span>
+        <h2 class="section-title">Verified Certifications</h2>
+      </div>
+    </div>
+
+    <div class="cert-grid">
+      <div class="cert-card">
+        <div>
+          <h3>Creative Production with AI: Images, Video &amp; Audio</h3>
+          <div class="cert-meta">Oct 2026 · EFH-2026-73PBJA2N</div>
+        </div>
+        <a class="cert-link" href="https://app.efham.ai/verify/Oz6MwfRefTOa6fTmv1NgcQ" target="_blank" rel="noopener">Verify certificate ↗</a>
+      </div>
+
+      <div class="cert-card">
+        <div>
+          <h3>Communicating with AI &amp; Claude</h3>
+          <div class="cert-meta">Oct 2026 · EFH-2026-EPCA5KW7</div>
+        </div>
+        <a class="cert-link" href="https://app.efham.ai/verify/2lYm2szR3QFcYTI1Zfi-Vw" target="_blank" rel="noopener">Verify certificate ↗</a>
+      </div>
+
+      <div class="cert-card">
+        <div>
+          <h3>AI Foundations</h3>
+          <div class="cert-meta">Oct 2026 · EFH-2026-VRWYAMPN</div>
+        </div>
+        <a class="cert-link" href="https://app.efham.ai/verify/h1l6WaEg2JkOCSOeobF5Hw" target="_blank" rel="noopener">Verify certificate ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section id="contact" class="container section" style="padding-top: 8px;">
+    <div class="final-cta">
+      <span class="sec-label">05<b>/</b>Contact</span>
+      <h2 class="cta-headline">Let&#39;s build your next <span class="gold">launch.</span></h2>
+      <p>Start with a free sample: send one product photo, get a 10-second AI ad in 48 hours. Limited to 3 brands a month.</p>
+      <div class="cta-row">
+        <a class="cta-btn wa" href="https://wa.me/201003206898?text=Hi%20Ahmed%2C%20I%27d%20like%20the%20free%2010-second%20sample%20ad.%20Here%20is%20my%20product%20photo%3A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>
+          Get a free sample on WhatsApp
+        </a>
+        <a class="cta-secondary" href="https://wa.me/201003206898?text=Hi%20Ahmed%2C%20I%27d%20like%20to%20talk%20about%20a%20web%20app%20project." target="_blank" rel="noopener">Talk about a web app</a>
+        <a class="cta-btn mail" href="mailto:ahmedelbehary504@gmail.com?subject=Project%20inquiry%20from%20your%20portfolio">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Send an email
+        </a>
+      </div>
+      <p class="reply-note"><span class="rn-dot" aria-hidden="true"></span>Usually replies within 24 hours (Cairo time)</p>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p class="disclaimer">
+        <strong>Transparency note:</strong> All original brand projects on this page (including all three short films, Dana Oud, Najd Roast, and Marina Heights) are concept productions created to demonstrate end-to-end creative direction and production standards. All workflow automations were built and stress-tested using sample data. The clinic booking page (/medical) is a demo for a fictional clinic, with sample data only.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close">×</button>
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <script>
+    // 1. Bind configured videos & CV link
+    (function applyConfig() {
+      const cvBtn = document.getElementById("cv-download-btn");
+      if (cvBtn && PORTFOLIO_CONFIG.cvUrl) {
+        cvBtn.href = PORTFOLIO_CONFIG.cvUrl;
+      }
+      document.querySelectorAll("video[data-video-key]").forEach((vid) => {
+        const key = vid.getAttribute("data-video-key");
+        const cfg = PORTFOLIO_CONFIG.videos[key];
+        if (!cfg) return;
+        if (cfg.poster) vid.setAttribute("poster", cfg.poster);
+        if (cfg.stream) { setupStream(vid, cfg); return; }
+        const source = document.createElement("source");
+        source.src = cfg.src;
+        source.type = "video/mp4";
+        vid.appendChild(source);
+      });
+    })();
+
+    // 1b. 1080p streaming player for the two films (chunked fMP4 via Media Source Extensions)
+    function setupStream(v, cfg) {
+      v.preload = "none";
+      const wrap = document.createElement("div");
+      wrap.className = "player";
+      v.parentNode.insertBefore(wrap, v);
+      wrap.appendChild(v);
+      const go = document.createElement("button");
+      go.className = "go"; go.type = "button";
+      go.setAttribute("aria-label", "Play in 1080p");
+      go.innerHTML = "<span>Play in 1080p</span>";
+      wrap.appendChild(go);
+      go.addEventListener("click", async () => {
+        go.hidden = true;
+        document.querySelectorAll("video").forEach((o) => { if (o !== v && !o.paused) o.pause(); });
+        if (!v.dataset.started) {
+          v.dataset.started = "1";
+          try { await stream(v, cfg.stream, cfg.src); } catch (e) { v.src = cfg.src; }
+        }
+        try { await v.play(); } catch (e) {}
+      });
+    }
+
+    async function stream(v, dir, fallback) {
+      const MS = window.ManagedMediaSource || window.MediaSource;
+      const fetchBuf = async (u) => { const r = await fetch(u); if (!r.ok) throw new Error(u); return r.arrayBuffer(); };
+      let meta = null;
+      try { meta = await (await fetch(dir + "/index.json")).json(); } catch (e) {}
+      const type = meta ? 'video/mp4; codecs="' + meta.codecs + '"' : "";
+      if (!meta || !MS || !MS.isTypeSupported(type)) { v.src = fallback; return; }
+      const ms = new MS();
+      if (window.ManagedMediaSource) v.disableRemotePlayback = true;
+      v.src = URL.createObjectURL(ms);
+      await new Promise((r) => ms.addEventListener("sourceopen", r, { once: true }));
+      ms.duration = meta.duration;
+      const sb = ms.addSourceBuffer(type);
+      const idle = () => sb.updating ? new Promise((r) => sb.addEventListener("updateend", r, { once: true })) : Promise.resolve();
+      sb.appendBuffer(await fetchBuf(dir + "/init.mp4")); await idle();
+      const C = meta.chunks, N = C.length, end = (k) => (k + 1 < N ? C[k + 1].t : meta.duration);
+      const at = (t) => { let i = 0; for (let k = 0; k < N; k++) if (C[k].t <= t + 0.05) i = k; return i; };
+      const has = (k) => {
+        const a = C[k].t + 0.3, b = end(k) - 0.3;
+        for (let i = 0; i < sb.buffered.length; i++) if (sb.buffered.start(i) <= a && sb.buffered.end(i) >= b) return true;
+        return false;
+      };
+      let busy = false;
+      async function pump() {
+        if (busy) return; busy = true;
+        try {
+          for (;;) {
+            const i = at(v.currentTime), k = [i, i + 1].find((j) => j < N && !has(j));
+            if (k === undefined) break;
+            const buf = await fetchBuf(dir + "/" + C[k].f);
+            const back = v.currentTime - 30;
+            if (back > 0) { await idle(); sb.remove(0, back); await idle(); }
+            try { await idle(); sb.appendBuffer(buf); await idle(); }
+            catch (e) {
+              if (e.name !== "QuotaExceededError") throw e;
+              await idle(); sb.remove(0, Math.max(0.1, v.currentTime - 3)); await idle(); sb.appendBuffer(buf); await idle();
+            }
+            if (k === N - 1 && ms.readyState === "open") { try { ms.endOfStream(); } catch (e) {} }
+          }
+        } catch (e) { console.warn(e); } finally { busy = false; }
+      }
+      ["timeupdate", "seeking", "waiting"].forEach((ev) => v.addEventListener(ev, pump));
+      pump();
+    }
+
+    // 2. Category Filter Tabs
+    (function reelSound() {
+      const v = document.getElementById("reel-video");
+      const b = document.getElementById("reel-sound");
+      if (!v || !b) return;
+      b.addEventListener("click", () => {
+        v.muted = !v.muted;
+        if (!v.muted) { v.currentTime = 0; v.play(); }
+        b.querySelector(".snd-txt").textContent = v.muted ? "Sound off" : "Sound on";
+        b.classList.toggle("on", !v.muted);
+        b.setAttribute("aria-pressed", String(!v.muted));
+      });
+      const bar = document.getElementById("reel-bar");
+      if (bar) v.addEventListener("timeupdate", () => { if (v.duration) bar.style.transform = "scaleX(" + (v.currentTime / v.duration) + ")"; });
+    })();
+
+    (function quickReel() {
+      const track = document.getElementById("qr-track"); if (!track) return;
+      const cards = [...track.querySelectorAll(".qr-card")], bar = document.getElementById("qr-bar");
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const load = (v) => { if (!v.getAttribute("src") && v.dataset.src) v.src = v.dataset.src; };
+      const play = (c) => { if (reduce) return; const v = c.querySelector("video"); load(v); const p = v.play(); if (p) p.then(() => c.classList.add("playing")).catch(() => {}); };
+      const stop = (c) => { const v = c.querySelector("video"); v.pause(); c.classList.remove("playing"); };
+      if (window.matchMedia("(hover: hover)").matches) {
+        cards.forEach((c) => { c.addEventListener("mouseenter", () => play(c)); c.addEventListener("mouseleave", () => stop(c)); c.addEventListener("focus", () => play(c)); c.addEventListener("blur", () => stop(c)); });
+      } else if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver((es) => es.forEach((e) => (e.intersectionRatio > 0.7 ? play(e.target) : stop(e.target))), { threshold: [0, 0.7, 1] });
+        cards.forEach((c) => io.observe(c));
+      }
+      const upd = () => { const sw = track.scrollWidth, cw = track.clientWidth, max = sw - cw; const vis = cw / sw; const pos = max > 0 ? track.scrollLeft / max : 0; if (bar) bar.style.transform = "scaleX(" + (vis + (1 - vis) * pos) + ")"; };
+      track.addEventListener("scroll", upd, { passive: true }); window.addEventListener("resize", upd); upd();
+      document.querySelectorAll(".qr-arrow").forEach((b) => b.addEventListener("click", () => { const step = cards[0].getBoundingClientRect().width + 14; track.scrollBy({ left: step * Number(b.dataset.dir), behavior: reduce ? "auto" : "smooth" }); }));
+      cards.forEach((c) => c.addEventListener("click", () => { document.querySelectorAll(".hidden-by-filter").forEach((x) => x.classList.remove("hidden-by-filter")); document.querySelectorAll(".filter-btn[data-filter]").forEach((b) => b.classList.toggle("active", b.dataset.filter === "all")); }));
+    })();
+
+    (function countUp() {
+      const els = document.querySelectorAll(".stat b[data-count]"); if (!els.length || !("IntersectionObserver" in window)) return;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const run = (el) => { const end = +el.dataset.count, suf = el.dataset.suffix || "", t0 = performance.now(), dur = 1100;
+        const step = (t) => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = Math.round(end * e) + suf; if (k < 1) requestAnimationFrame(step); };
+        el.textContent = "0" + suf; requestAnimationFrame(step); };
+      const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { run(e.target); io.unobserve(e.target); } }), { threshold: 0.6 });
+      els.forEach((el) => io.observe(el));
+    })();
+
+    (function polish() {
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const bar = document.getElementById("scroll-bar");
+      let ticking = false;
+      const onScroll = () => { if (ticking) return; ticking = true; requestAnimationFrame(() => { const h = document.documentElement.scrollHeight - innerHeight; if (bar) bar.style.transform = "scaleX(" + (h > 0 ? scrollY / h : 0) + ")"; ticking = false; }); };
+      addEventListener("scroll", onScroll, { passive: true }); onScroll();
+      const targets = document.querySelectorAll(".section-header, .quick-reel, .stat, .project-card, .step-card, .cert-card, .final-cta, .web-steps, .clinic-card");
+      if (!reduce && "IntersectionObserver" in window) {
+        targets.forEach((el) => el.classList.add("reveal"));
+        const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px", threshold: 0.05 });
+        targets.forEach((el) => io.observe(el));
+      }
+      const ring = document.querySelector(".cursor-ring");
+      if (ring && !reduce && matchMedia("(hover: hover) and (pointer: fine)").matches) {
+        let x = innerWidth / 2, y = innerHeight / 2, rx = x, ry = y, raf = 0;
+        const loop = () => { rx += (x - rx) * 0.22; ry += (y - ry) * 0.22; ring.style.transform = "translate(" + rx + "px," + ry + "px)"; raf = (Math.abs(x - rx) + Math.abs(y - ry) > 0.3) ? requestAnimationFrame(loop) : 0; };
+        addEventListener("mousemove", (e) => { x = e.clientX; y = e.clientY; ring.classList.add("on"); if (!raf) raf = requestAnimationFrame(loop); }, { passive: true });
+        document.addEventListener("mouseleave", () => ring.classList.remove("on"));
+        document.addEventListener("mouseover", (e) => ring.classList.toggle("big", !!e.target.closest("a, button, summary, .qr-card")));
+      }
+    })();
+
+    const menuBtn = document.querySelector(".menu-btn"), siteNav = document.getElementById("site-nav");
+    if (menuBtn && siteNav) {
+      const setMenu = (open) => { siteNav.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", open); menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu"); };
+      menuBtn.addEventListener("click", () => setMenu(!siteNav.classList.contains("open")));
+      siteNav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
+    }
+    const filterBtns = document.querySelectorAll(".filter-btn[data-filter]");
+    const projectCards = document.querySelectorAll(".project-card, .group-label");
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.getAttribute("data-filter");
+        filterBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        projectCards.forEach((card) => {
+          const cats = (card.getAttribute("data-category") || "").split(" ");
+          if (target === "all" || cats.includes(target)) {
+            card.classList.remove("hidden-by-filter");
+          } else {
+            card.classList.add("hidden-by-filter");
+          }
+        });
+        const work = document.getElementById("work");
+        if (work) work.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+
+    // 3. Copy Contact Info
+    document.querySelectorAll(".copy-btn").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const val = btn.getAttribute("data-copy");
+        try {
+          await navigator.clipboard.writeText(val);
+          const old = btn.textContent;
+          btn.textContent = "Copied";
+          setTimeout(() => (btn.textContent = old), 1600);
+        } catch (e) {
+          btn.textContent = "Copy";
+        }
+      });
+    });
+
+    // 4. Interactive Sheet Tabs (Corporate Training Requests Output)
+    const sheetTabs = document.querySelectorAll(".sheet-tab");
+    const sheetPanels = document.querySelectorAll(".sheet-panel");
+    sheetTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const key = tab.getAttribute("data-sheet");
+        sheetTabs.forEach((t) => t.classList.remove("active"));
+        sheetPanels.forEach((p) => p.classList.remove("active"));
+        tab.classList.add("active");
+        const activePanel = document.querySelector(`.sheet-panel[data-panel="${key}"]`);
+        if (activePanel) activePanel.classList.add("active");
+      });
+    });
+
+    // 5. Image Lightbox
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const lightboxClose = document.getElementById("lightbox-close");
+
+    document.querySelectorAll(".gallery-item img, .auto-card-img img").forEach((img) => {
+      img.addEventListener("click", () => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.classList.add("open");
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightboxImg.src = "";
+    }
+    lightbox.addEventListener("click", closeLightbox);
+    lightboxClose.addEventListener("click", closeLightbox);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
+  </script>
+
+  <div class="cv-modal" id="cv-modal" role="dialog" aria-modal="true" aria-label="Ahmed Elbehary CV">
+    <div class="cv-modal-bar">
+      <a class="dl" id="cv-modal-dl" href="Ahmed-Elbehary-CV.pdf" download="Ahmed-Elbehary-CV.pdf" target="_blank" rel="noopener">Download PDF ↓</a>
+      <button type="button" class="x" id="cv-modal-close">Close ✕</button>
+    </div>
+    <img src="media/cv.jpg" alt="Ahmed Elbehary — CV" loading="lazy">
+  </div>
+  <script>
+    (function(){
+      var btn=document.getElementById('cv-download-btn'), m=document.getElementById('cv-modal');
+      if(!btn||!m) return;
+      var dl=document.getElementById('cv-modal-dl');
+      if (typeof PORTFOLIO_CONFIG!=='undefined' && PORTFOLIO_CONFIG.cvUrl) dl.href = PORTFOLIO_CONFIG.cvUrl;
+      btn.addEventListener('click',function(e){ e.preventDefault(); m.classList.add('open'); document.body.style.overflow='hidden'; m.scrollTop=0; });
+      function close(){ m.classList.remove('open'); document.body.style.overflow=''; }
+      document.getElementById('cv-modal-close').addEventListener('click',close);
+      // Inside the Claude artifact viewer plain download links are blocked; use the platform's downloads capability there.
+      var dlApi=null, pdfBlob=null;
+      if (window.claude && typeof window.claude.use==='function') {
+        window.claude.use('downloads').then(function(d){ dlApi=d; }).catch(function(){});
+      }
+      function getPdf(){ return pdfBlob ? Promise.resolve(pdfBlob) : fetch(dl.getAttribute('href')).then(function(r){ if(!r.ok) throw new Error('fetch'); return r.blob(); }).then(function(b){ pdfBlob=b; return b; }); }
+      btn.addEventListener('click',function(){ if(dlApi) getPdf().catch(function(){}); });
+      dl.addEventListener('click',function(e){
+        if(!dlApi) return; // normal hosting: let the link download/open the PDF
+        e.preventDefault();
+        var old=dl.textContent;
+        getPdf().then(function(b){ return dlApi.save({filename:'Ahmed-Elbehary-CV.pdf', data:b}); })
+          .then(function(){ dl.textContent='Saved ✓'; setTimeout(function(){ dl.textContent=old; },2500); })
+          .catch(function(err){
+            var c=err&&err.code;
+            if(c==='declined') return;
+            if(c==='rate_limited'){ dl.textContent='One moment…'; setTimeout(function(){ dl.textContent=old; },2500); return; }
+            dl.textContent='Download not available here — view the CV below'; setTimeout(function(){ dl.textContent=old; },4000);
+          });
+      });
+      m.addEventListener('click',function(e){ if(e.target===m) close(); });
+      document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+    })();
+  </script>
+</body>
+</html>
